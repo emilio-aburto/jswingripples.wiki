@@ -12,4 +12,4 @@ clase o método se pueden insertar como texto.
 Las anotaciones se exportan en el registro de acciones del usuario, con acción de tipo 
 “Annotation”. Se agrega una columna “comentario” al CSV exportado para esto.
 
-## [[RU004:-Telemetria-(Emilio)]]
+## [[RU004: Telemetria (Emilio)|RU004:-Telemetria-(Emilio)]]
