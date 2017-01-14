@@ -13,3 +13,14 @@ Las anotaciones se exportan en el registro de acciones del usuario, con acción 
 “Annotation”. Se agrega una columna “comentario” al CSV exportado para esto.
 
 ## [[RU004: Telemetria (Emilio)|RU004:-Telemetria-(Emilio)]]
+
+### RU 005: Agregar registro de acciones a repositorio git.
+
+El archivo de registro de acciones debe ser agregado al repositorio git en una carpeta llamada ".jRipples". Debe existir un archivo de registro de acciones por cada session.
+
+### RU 006: Exportar anotaciones y marcas del proceso de cambio.
+
+Se debe poder exportar las anotaciones y las marcas del proceso de cambio, en forma de comentarios en el código fuente. Estos comentarios deben ubicarse al final de los archivos.
+
+### RU 007: Hacer commits locales con git.
+Se debe poder hacer commits locales con git, al finalizar una fase del proceso de cambio. En el mensaje de los commits debe incluirse la fase finalizada y el issue relacionado.
